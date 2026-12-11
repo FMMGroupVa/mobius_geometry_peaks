@@ -1,0 +1,16 @@
+domain,title,example,K,N,R2,RMSE,baseline,representation,figure,panel,source_file
+Astrophysics,Stellar flare,Flare_uni_1_1,1,99,0.957908136352854,2047.22256379228,-2097.75073150669,shift,main,a,datos/Flare_uni_1_1_curves.csv
+Pharmacology,Theophylline concentration,Pharmacokinetics_uni,1,11,0.953614013672812,0.623144672000108,1.88814017009352,shift,main,b,datos/Pharmacokinetics_uni_curves.csv
+Climatology,Annual temperature (Vancouver),Climate_temperature,1,365,0.992655625891523,0.442848671163068,10.4099553333159,original,main,c,datos/Climate_temperature_curves.csv
+Hydrology,Successive river floods,Hydrology_multi,2,41,0.989039318234525,16.3506623784175,162.364031145199,shift,main,d,datos/Hydrology_multi_curves.csv
+Mechanical engineering,Bearing vibration envelope,Industrial_K2_refined_K4,4,227,0.987654976684533,0.0872957138552041,-0.968204933075236,shift,main,e,datos/Industrial_K2_refined_K4_curves.csv
+Materials physics,Thermoluminescence glow curve,Thermoluminescence_multi,3,250,0.997758833114493,1068.86105715779,-7846.23894055529,shift,main,f,datos/Thermoluminescence_multi_curves.csv
+Cardiac imaging,Tissue Doppler velocity,TDI_124_K4,4,1001,0.991350507331641,0.458396000175171,-11.9587784098539,original,main,g,datos/TDI_124_K4_curves.csv
+Respiratory physiology,Respiratory capnography,Capnography_case1_cycle3_K2,2,243,0.998229365851741,0.249544061989835,-3.8559003278612,shift,main,h,datos/Capnography_case1_cycle3_K2_curves.csv
+Electrochemistry,Cyclic voltammetry,Voltammetry_cycle_refined_K2,2,1600,0.987574488146239,1.07179327515046,-3.55887277618418,original,main,i,datos/Voltammetry_cycle_refined_K2_curves.csv
+Ecology,Canadian lynx captures,Ecology_uni,1,11,0.95606135174617,246.796341114601,-10.723804259136,shift,supp,a,datos/Ecology_uni_curves.csv
+Hydrology,Single river flood,Hydrology_uni,1,41,0.976615123476883,55.5469186958097,198.285628410442,shift,supp,b,datos/Hydrology_uni_curves.csv
+Biomechanics,Running acceleration,Running_K1,1,33,0.971283687374168,0.456131714742349,0.848185802826384,shift,supp,c,datos/Running_K1_curves.csv
+Energy systems,Daily electricity demand,Electricity_K1,1,48,0.990216488424554,91.7587392015075,4658.25399858353,original,supp,d,datos/Electricity_K1_curves.csv
+Environmental physics,Ambient gamma dose rate,Radiation_K2,2,19,0.95301437219882,0.000883993879032535,0.0938190167240793,shift,supp,e,datos/Radiation_K2_curves.csv
+Energy systems,Bimodal electricity demand,Electricity_K2,2,48,0.966389708208616,59.8155022264839,3807.00443779164,original,supp,f,datos/Electricity_K2_curves.csv

@@ -1,0 +1,16 @@
+key,title,domain,K,reference,xlab,ylab,mode,angular_mapping
+Flare_uni_1_1,Stellar flare,Astrophysics,1,0.958,Elapsed time (min),Detrended intensity (original units),shift,half-inclusive
+Pharmacokinetics_uni,Theophylline concentration,Pharmacology,1,0.954,Time (h),Concentration (mg/L),shift,full-inclusive
+Ecology_uni,Canadian lynx captures,Ecology,1,0.956,Year,Annual captures,shift,full-inclusive
+Hydrology_uni,Single river flood,Hydrology,1,0.977,Elapsed time (days),Discharge (ft3/s),shift,full-inclusive
+Climate_temperature,Annual temperature (Vancouver),Climatology,1,0.993,Day of year,Temperature (deg C),original,full-half-open
+Running_K1,Running acceleration,Biomechanics,1,0.971,Elapsed time (s),Acceleration (original units),shift,half-inclusive
+Electricity_K1,Daily electricity demand,Energy systems,1,0.99,Local time (h),Demand (MWh),original,full-half-open
+Hydrology_multi,Successive river floods,Hydrology,2,0.989,Elapsed time (days),Discharge (ft3/s),shift,full-inclusive
+Industrial_K2_refined_K4,Bearing vibration envelope,Mechanical engineering,4,0.987654976684533,Elapsed time (s),Envelope (original units),shift,half-inclusive
+Thermoluminescence_multi,Thermoluminescence glow curve,Materials physics,3,0.998,Original coordinate,Intensity (original units),shift,full-inclusive
+TDI_124_K4,Tissue Doppler velocity,Cardiac imaging,4,0.9914,Cardiac phase (rad),Tissue velocity (original units),original,full-inclusive
+Voltammetry_cycle_refined_K2,Cyclic voltammetry,Electrochemistry,2,0.987574488146239,Acquisition index,Current (microA),original,half-inclusive
+Radiation_K2,Ambient gamma dose rate,Environmental physics,2,0.953,Days since 2005-01-01,Dose rate (microSv/h),shift,half-inclusive
+Electricity_K2,Bimodal electricity demand,Energy systems,2,0.966,Local time (h),Demand (MWh),original,full-half-open
+Capnography_case1_cycle3_K2,Respiratory capnography,Respiratory physiology,2,0.9982,Time (s),CO2 (original units),shift,full-half-open
