@@ -1,6 +1,6 @@
 # A common Möbius geometry for peaked signals: the structure of dipolar propagation
 
-Support and reproducibility materials for the article by Cristina Rueda and Christian Canedo (University of Valladolid).
+Support and reproducibility materials for the article.
 
 ## Contents
 
@@ -21,6 +21,5 @@ python -m pip install -r requirements.txt
 python PythonScripts/Dipolar_and_transient_profiles.py
 ```
 
-All R outputs are saved under `results/`. The empirical figure script uses the saved fits without re-estimation. The refinement script reads only the two observation files (`Industrial_observations.csv` and `Voltammetry_observations.csv`), uses a fixed random seed and writes new fits separately. Because the historical initial fits are not used, new optimization results may differ from the saved fits. The original acquisition and preprocessing of the remaining empirical series are not reproduced here.
-
+All R outputs are saved under `results/`. The empirical figure script uses the saved fits without re-estimation. The refinement script reads only the two observation files (`Industrial_observations.csv` and `Voltammetry_observations.csv`), uses a fixed random seed and writes new fits separately. 
 In the observation files, `x` is the recorded coordinate, `observed` the signal value and `angle` the normalized angular coordinate. The selection manifest records the angular mapping for each saved fit. `Comparison.csv` records the historical refinement results.
